@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1120" height="725" viewBox="0 0 1120 725">
+  <rect width="1120" height="725" fill="#F5F7FA"/>
+  <g font-family="Arial, sans-serif" fill="#25374A">
+
+    <text x="38" y="46" font-size="29" font-weight="bold">DFC diagnostic findings</text>
+    <text x="38" y="73" font-size="16">Evidence checkpoint: November 27, 2026</text>
+
+    <rect x="38" y="91" width="15" height="15" fill="#298779"/>
+    <text x="61" y="104" font-size="14">Complete</text>
+
+    <rect x="165" y="91" width="15" height="15" fill="#E1AD54"/>
+    <text x="188" y="104" font-size="14">Partial</text>
+
+    <rect x="275" y="91" width="15" height="15" fill="#BB6971"/>
+    <text x="298" y="104" font-size="14">Zero</text>
+
+    <text x="891" y="104" font-size="14">Complete fraction</text>
+
+    <text x='38' y='157' font-size='16'>Semantic extraction</text>
+<rect x='315' y='139' width='319' height='27' fill='#298779'/>
+<rect x='634' y='139' width='235' height='27' fill='#E1AD54'/>
+<rect x='869' y='139' width='6' height='27' fill='#BB6971'/>
+<text x='891' y='158' font-size='17'>57/100 (57.0%)</text>
+<text x='315' y='187' font-size='14'>57 complete | 42 partial | 1 zero</text>
+<text x='38' y='234' font-size='16'>Conditional amount and grouping</text>
+<rect x='315' y='216' width='140' height='27' fill='#298779'/>
+<rect x='455' y='216' width='336' height='27' fill='#E1AD54'/>
+<rect x='791' y='216' width='84' height='27' fill='#BB6971'/>
+<text x='891' y='235' font-size='17'>20/80 (25.0%)</text>
+<text x='315' y='264' font-size='14'>20 complete | 48 partial | 12 zero</text>
+<text x='38' y='311' font-size='16'>Additional facts</text>
+<rect x='315' y='293' width='67' height='27' fill='#298779'/>
+<rect x='382' y='293' width='280' height='27' fill='#E1AD54'/>
+<rect x='662' y='293' width='213' height='27' fill='#BB6971'/>
+<text x='891' y='312' font-size='17'>31/260 (11.9%)</text>
+<text x='315' y='341' font-size='14'>31 complete | 130 partial | 99 zero</text>
+
+    <text x="38" y="378" font-size="16">440 formal ratings: 108 complete, 220 partial, 112 zero</text>
+    <text x="38" y="402" font-size="14">Zero denotes absent or incorrect content under the rubric.</text>
+
+    <text x="38" y="439" font-size="22" font-weight="bold">Priority diagnostic criteria</text>
+
+    <rect x="38" y="456" width="506" height="91" rx="8" fill="#E1EAF3"/>
+    <text x="56" y="485" font-size="21" font-weight="bold">C03 | 26 zero ratings</text>
+    <text x="56" y="518" font-size="16">Payer and attendee scope</text>
+
+    <rect x="564" y="456" width="518" height="91" rx="8" fill="#E6ECE2"/>
+    <text x="582" y="485" font-size="21" font-weight="bold">S195_06 | 10 partial ratings</text>
+    <text x="582" y="518" font-size="16">Statutory conditions and expense exclusions</text>
+
+    <rect x="38" y="560" width="506" height="91" rx="8" fill="#F4E9D7"/>
+    <text x="56" y="589" font-size="21" font-weight="bold">A07 | 0/26 complete</text>
+    <text x="56" y="622" font-size="16">Employer-level annual award limits</text>
+
+    <rect x="564" y="560" width="518" height="91" rx="8" fill="#DDEDE9"/>
+    <text x="582" y="589" font-size="21" font-weight="bold">G02 | 0/26 complete</text>
+    <text x="582" y="622" font-size="16">Expense history and chronology</text>
+
+    <text x="38" y="690" font-size="14">Provisional model-assisted ratings. Independent assessment pending. Causation not established.</text>
+
+  </g>
+</svg>
